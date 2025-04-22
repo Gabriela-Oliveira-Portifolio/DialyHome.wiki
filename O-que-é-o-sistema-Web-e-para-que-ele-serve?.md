@@ -8,3 +8,12 @@ O objetivo é oferecer uma plataforma confiável e intuitiva, que transforme o t
 
 ## Objetivo
 O objetivo deste projeto é desenvolver uma aplicação web para o monitoramento e controle de pacientes que realizam diálise peritoneal domiciliar. A plataforma permitirá que os pacientes registrem informações clínicas essenciais, como pressão arterial, ultrafiltração, tempo de permanência da solução, glicose e sintomas, enquanto os médicos poderão acompanhar os dados em tempo real por meio de um painel interativo. Além disso, o sistema contará com alertas automatizados para lembrar os pacientes dos horários de medicação e sessões de diálise, além de notificar médicos sobre possíveis complicações. Com uma interface intuitiva e responsiva, acessível em dispositivos móveis e desktops, a aplicação busca facilitar a adesão ao tratamento, melhorar a comunicação entre pacientes e profissionais de saúde e auxiliar na identificação precoce de anomalias, promovendo um cuidado mais seguro e eficiente.
+
+## Qual problema esse software resolve?
+* Dificuldade no registro e controle manual de informações críticas da diálise peritoneal
+* Atraso no acesso dos médicos aos dados dos pacientes
+* Falta de monitoramento em tempo real de parâmetros clínicos importantes
+* Dificuldade dos pacientes em manter a adesão consistente ao tratamento
+* Comunicação inadequada entre pacientes e equipe médica
+* Ausência de alertas para situações de risco ou irregularidades no tratamento
+* Complexidade na visualização de tendências e padrões nos dados clínicos
