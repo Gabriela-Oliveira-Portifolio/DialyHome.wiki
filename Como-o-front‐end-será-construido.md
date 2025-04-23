@@ -31,3 +31,8 @@ O sistema adotará os seguintes padrões arquiteturais:
 * Service Layer: 
 * * Camada de serviços que encapsula a lógica de negócios complexa, separando-a dos controladores.
 
+
+## Modelos C4
+[Diagrama C4 dialise peritonial](https://github.com/Gabriela-Oliveira-Portifolio/DialyHome/blob/main/C4model_dialise_peritonial.svg)
+
+
