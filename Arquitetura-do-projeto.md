@@ -9,13 +9,13 @@ Implementa a lógica de negócios como módulos internos dentro da mesma aplica�
 * Módulo de Diálise: 
   * Gerencia registros de sessões de diálise
 * Módulo de Sintomas: 
-* * Processamento e armazenamento de sintomas
+  * Processamento e armazenamento de sintomas
 * Módulo de Alertas: 
-* * Geração e envio de notificações
+  * Geração e envio de notificações
 * Módulo de Comunicação: 
-* * Gerencia mensagens entre pacientes e médicos
+  * Gerencia mensagens entre pacientes e médicos
 * Módulo de Análise: 
-* * Processamento de dados para identificar tendências
+  * Processamento de dados para identificar tendências
 
 ### Camada de Dados: 
 Um único banco de dados relacional (PostgreSQL) para armazenamento de todas as informações do sistema, com esquema bem definido e normalizado.
