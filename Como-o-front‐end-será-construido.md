@@ -5,9 +5,9 @@ A arquitetura do sistema será monolítica modular, composta por um único siste
 Interfaces web responsivas para pacientes e médicos, implementadas utilizando React e Bootstrap. Esta camada será responsável pela experiência do usuário, com rotas e componentes separados para cada tipo de usuário.
 
 ### Camada de Aplicação: 
-* * Implementa a lógica de negócios como módulos internos dentro da mesma aplicação:
+Implementa a lógica de negócios como módulos internos dentro da mesma aplicação:
 * Módulo de Diálise: 
-* * Gerencia registros de sessões de diálise
+  * Gerencia registros de sessões de diálise
 * Módulo de Sintomas: 
 * * Processamento e armazenamento de sintomas
 * Módulo de Alertas: 
