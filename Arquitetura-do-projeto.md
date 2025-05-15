@@ -33,9 +33,13 @@ O sistema adotará os seguintes padrões arquiteturais:
 
 
 ## Modelos C4
+### Nivel1 - Contexto
 ![C4model_dialise_peritonial_Nivel1_Contexto puml](https://github.com/user-attachments/assets/8a1f485e-d8ff-445b-8175-bac8cfaa955c)
+### Nivel2 - Containers
 ![C4model_dialise_peritonial_Nivel1_Container puml](https://github.com/user-attachments/assets/a1a6cdec-454b-4b2b-b3f7-b4f7a8a8ddf4)
+### Nivel3 - Componentes
 ![C4model_dialise_peritonial_Nivel1_Componentes (Backend) puml](https://github.com/user-attachments/assets/dce90fab-a3a1-4809-8226-48cf4552454b)
+### Fluxo Critico
 ![Fluxos_Criticos](https://github.com/user-attachments/assets/b59dffe6-95aa-489c-bcce-6be0d7ee1194)
 
 
