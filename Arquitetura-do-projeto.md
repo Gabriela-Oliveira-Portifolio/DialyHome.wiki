@@ -45,15 +45,15 @@ O sistema adotará os seguintes padrões arquiteturais:
 
 
 
-📚 Legenda Estratégica
-Camadas Arquiteturais
-Web: React + Bootstrap (Componentes reutilizáveis)
-API: Express + Services (Módulos funcionais)
-Dados: PostgreSQL + Sequelize (Modelagem relacional)
+## Legenda Estratégica:
+## Camadas Arquiteturais
+* Web: React + Bootstrap (Componentes reutilizáveis)
+* API: Express + Services (Módulos funcionais)
+* Dados: PostgreSQL + Sequelize (Modelagem relacional)
 
-Padrões Chave
-MVC para separação de responsabilidades
-Repository Pattern para isolamento da persistência
-Service Layer para encapsular regras de negócio
+### Padrões Chave
+* MVC para separação de responsabilidades
+* Repository Pattern para isolamento da persistência
+* Service Layer para encapsular regras de negócio
 
 
