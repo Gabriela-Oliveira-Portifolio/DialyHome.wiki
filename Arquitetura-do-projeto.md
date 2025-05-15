@@ -34,18 +34,10 @@ O sistema adotará os seguintes padrões arquiteturais:
 
 ## Modelos C4
 [Diagrama C4 dialise peritonial](https://github.com/Gabriela-Oliveira-Portifolio/DialyHome/blob/main/C4model_dialise_peritonial.svg)
-
-
-![C4model_dialise_peritonial_Nivel1_Contexto puml](https://github.com/user-attachments/assets/fa3fead6-77a3-4212-be6f-5ea26c5fb93c)
-
-
-![C4model_dialise_peritonial_Nivel1_Container puml](https://github.com/user-attachments/assets/d3702ede-f1ac-4205-9185-bb0b7d40050a)
-
-
-![C4model_dialise_peritonial_Nivel1_Componentes (Backend) puml](https://github.com/user-attachments/assets/adde912a-7191-4845-9f02-d967a65d4e35)
-
-
-![Fluxos_Criticos](https://github.com/user-attachments/assets/a7629e4d-451e-4598-a9b4-1baffffbee8b)
+[C4model_dialise_peritonial_Nivel1_Contexto puml](https://github.com/user-attachments/assets/fa3fead6-77a3-4212-be6f-5ea26c5fb93c)
+[C4model_dialise_peritonial_Nivel1_Container puml](https://github.com/user-attachments/assets/d3702ede-f1ac-4205-9185-bb0b7d40050a)
+[C4model_dialise_peritonial_Nivel1_Componentes (Backend) puml](https://github.com/user-attachments/assets/adde912a-7191-4845-9f02-d967a65d4e35)
+[Fluxos_Criticos](https://github.com/user-attachments/assets/a7629e4d-451e-4598-a9b4-1baffffbee8b)
 
 
 📚 Legenda Estratégica
