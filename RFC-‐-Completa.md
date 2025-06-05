@@ -1,0 +1,144 @@
+Título do Projeto: Sistema Web para controle de informações geradas pela Dialise Peritoneal Domiciliar.
+Nome do Estudante: Gabriela Constante de Oliveira.
+Curso: Engenharia de Software.
+Data de Entrega: -.
+
+# Resumo
+Este documento (RFC) apresenta o desenvolvimento do DialyHome, uma aplicação web voltada para o monitoramento e controle do tratamento de pacientes com insuficiência renal crônica que realizam diálise peritoneal em casa.
+
+# 1. Introdução
+## Contexto: 
+A insuficiência renal crônica afeta milhares de pessoas no Brasil e no mundo, exigindo acompanhamento contínuo e cuidados rigorosos. A diálise peritoneal surge como uma alternativa que proporciona mais autonomia aos pacientes, permitindo que o tratamento seja realizado em casa. No entanto, essa liberdade traz desafios, pois é fundamental monitorar parâmetros clínicos essenciais, como pressão arterial, ultrafiltração (UF) total, níveis de glicose, sintomas e o tempo de permanência da solução de diálise no peritônio. O registro manual dessas informações pode dificultar o tratamento, gerando atrasos no monitoramento e perda de dados. Nesse cenário, a tecnologia tem desempenhado um papel fundamental na otimização de processos na área da saúde, melhorando a comunicação entre pacientes e profissionais. Diante desse contexto, este trabalho propõe o desenvolvimento de uma aplicação web para facilitar o registro e o acompanhamento dos dados clínicos da diálise peritoneal.
+
+## Justificativa:
+O desenvolvimento do DialyHome demonstra como soluções tecnológicas podem ser aplicadas de forma eficaz em contextos críticos da área da saúde. A aplicação de conceitos de usabilidade, responsividade, segurança da informação e integração em tempo real reforça a importância da engenharia de software na criação de sistemas que impactam diretamente a qualidade de vida de tantas pessoas ao redor do mundo.
+
+## Objetivos: 
+O projeto propõe o desenvolvimento de uma solução digital para apoiar o tratamento de pacientes em diálise peritoneal domiciliar, com foco na praticidade e segurança do acompanhamento clínico. A aplicação web permitirá o registro estruturado de informações diárias pelos pacientes, integrando automaticamente esses dados a um painel acessado pelos profissionais de saúde. Com isso, busca-se tornar o processo de monitoramento mais ágil, preciso e proativo.
+Funcionalidades como lembretes automatizados e notificações de risco foram incorporadas para reduzir esquecimentos e facilitar a intervenção médica em tempo hábil. A interface foi pensada para ser acessível em diferentes dispositivos, oferecendo uma experiência fluida e amigável tanto para pacientes quanto para médicos.
+
+# 2. Descrição do Projeto
+## Tema do Projeto: Detalhes do tema, incluindo o produto ou ferramenta a ser desenvolvido.
+## Problemas a Resolver: 
+* Dificuldade no registro e controle manual de informações críticas da diálise peritoneal
+* Atraso no acesso dos médicos aos dados dos pacientes
+* Falta de monitoramento em tempo real de parâmetros clínicos importantes
+* Comunicação inadequada entre pacientes e equipe médica
+* Ausência de alertas para situações de risco ou irregularidades no tratamento
+* Complexidade na visualização de tendências e padrões nos dados clínicos
+## Limitações: Delimitação dos problemas que o projeto não abordará.
+
+# 3. Especificação Técnica
+
+3.1. Requisitos de Software
+## Lista de Requisitos: 
+## Requisitos Funcionais (RF)
+
+### Módulo de Pacientes
+* RF01: O sistema deve possibilitar o registro diário dos parâmetros de diálise (pressão arterial, drenagem inicial, UF total, tempo de permanência, glicose, dextrose)
+* RF02: O sistema deve permitir o registro de sintomas durante o tratamento
+* RF03: O sistema deve enviar lembretes via e-mail sobre horários de medicação e sessões de diálise
+* RF04: O sistema deve permitir o cadastro de informações sobre os remédios utilizados (nome, horário, frequência)
+* RF05: O sistema deve exibir histórico de tratamento com gráficos e tendências dos parâmetros
+* RF06: O sistema deve permitir a comunicação com o médico responsável via chat
+* RF07: O sistema deve permitir o upload de documentos e exames relacionados ao tratamento para visualização do médico
+
+### Módulo de Médicos
+* RF08: O sistema deve exibir um painel de controle com dados de todos os pacientes vinculados a ele
+* RF09: O sistema deve enviar ao médico alertas via email para acontecimentos fora da normalidade com os pacientes
+* RF10: O sistema deve gerar relatórios do tratamento do paciente (deve ser possível gerar um relatório por paciente e um relatório geral)
+* RF11: O sistema deve destacar divergências e situações de risco nos valores registrados
+* RF12: O sistema deve permitir o envio de recomendações personalizadas aos pacientes conforme o médico preferir
+
+### Módulo Administrativo
+* RF13: O sistema deve permitir o gerenciamento de usuários e permissões
+* RF14: O sistema deve permitir o vinculamento do médico com o paciente
+* RF15: O sistema deve possibilitar a auditoria de acessos e modificações
+* RF16: O sistema deve realizar backup automático dos dados
+* RF17: O sistema deve gerar estatísticas de uso e relatórios de desempenho
+* RF18: O sistema deve permitir o cadastro de pacientes com informações pessoais e clínicas
+* RF19: O sistema deve permitir o cadastro de médicos e seus locais de atendimento
+
+
+## Requisitos Não-Funcionais (RNF)
+
+### Usabilidade
+* RNF01: O sistema deve possuir interface intuitiva e acessível para usuários idosos.
+* RNF02: O sistema deve ser responsivo para uso em dispositivos móveis e desktop.
+* RNF03: O sistema deve oferecer orientações contextuais para auxiliar no uso das funcionalidades.
+
+### Segurança
+* RNF04: O sistema deve criptografar todos os dados pessoais e clínicos dos pacientes.
+* RNF05: O sistema deve estar em conformidade com a LGPD.
+
+### Desempenho
+* RNF06: O sistema deve ter tempo de resposta inferior a 2 segundos para operações comuns.
+* RNF07: O sistema deve suportar múltiplos acessos simultâneos sem degradação do desempenho.
+* RNF08: O sistema deve estar disponível 24/7.
+
+### Manutenibilidade
+* RNF09: O sistema deve permitir atualizações sem interromper o serviço.
+* RNF10: O sistema deve possuir documentação técnica completa.
+
+### Escalabilidade
+* RNF11: O sistema deve ser escalável horizontalmente para atender ao crescimento do número de usuários e volume de dados sem perda de desempenho.
+
+### Confiabilidade
+* RNF12: O sistema deve registrar logs de erros e falhas para auditoria e análise posterior.
+
+### Portabilidade
+* RNF13: O sistema deve ser compatível com os principais navegadores modernos (Chrome, Firefox, Safari, Edge).
+* RNF14: O sistema deve poder ser executado em diferentes sistemas operacionais, como Windows, macOS e Linux.
+
+### Auditabilidade
+* RNF15: O sistema deve manter histórico de alterações em dados sensíveis, com identificação do usuário responsável.
+
+## Representação dos Requisitos: 
+[Diagrama de Caso de Uso](https://github.com/Gabriela-Oliveira-Portifolio/DialyHome/blob/main/diagrama_caso_uso.svg)
+
+## 3.2. Considerações de Design
+Para o layout do projeto, o MVP será criado inicialmente utilizando uma paleta em tons claros, com o verde como cor auxiliar principal. Essa escolha visa transmitir leveza, tranquilidade e segurança, sensações importantes para um sistema voltado à saúde, especialmente em um contexto sensível como o da diálise peritoneal domiciliar.
+A estrutura da interface prioriza a simplicidade e a clareza, com foco em uma navegação intuitiva e direta. Os componentes serão dispostos de maneira hierárquica, destacando as informações mais relevantes, como dados clínicos recentes e notificações. O design responsivo será aplicado desde o início, garantindo que a aplicação funcione corretamente tanto em dispositivos móveis quanto em telas maiores, como notebooks e desktops.
+Além disso, a escolha tipográfica seguirá critérios de acessibilidade, com fontes legíveis e contraste adequado entre texto e fundo. Ícones universais e feedbacks visuais serão integrados à interface para facilitar o uso por pessoas com diferentes níveis de familiaridade com tecnologia.
+Visão Inicial da Arquitetura: Descrição dos componentes principais e suas interconexões.
+Padrões de Arquitetura: Indicação de padrões específicos utilizados (ex.: MVC, Microserviços).
+Modelos C4: Detalhamento da arquitetura em níveis: Contexto, Contêineres, Componentes, Código.
+
+## 3.3. Stack Tecnológica
+### JavaScript/TypeScript
+Escolhidos como linguagens principais tanto para o frontend quanto para o backend, permitindo compartilhamento de conhecimento e tipos entre as camadas do sistema.
+### Frameworks e Bibliotecas
+#### Frontend
+* React: Framework para construção de interfaces de usuário, escolhido pela sua ampla adoção e documentação
+* React Bootstrap: Biblioteca de componentes prontos que acelera o desenvolvimento da interface
+* Chart.js: Para visualização de dados e gráficos de evolução do tratamento
+* Axios: Para comunicação com a API
+
+#### CI/CD
+* GitHub Actions: Para integração contínua simples
+Monitoramento e Logs
+* Sentry: Para monitoramento de erros
+#### Testes
+* Jest: Framework de testes unitários React 
+* Testing Library: Para testes de componentes 
+* Supertest: Para testes de API
+
+#### Gestão de Projeto
+* Trello
+Para gerenciamento de tarefas: 
+* GitHub Wiki
+
+## 3.4. Considerações de Segurança
+O DialyHome trata dados sensíveis de saúde, o que torna a segurança da informação essencial. Para proteger a confidencialidade, integridade e disponibilidade dos dados, o sistema adotará autenticação segura, criptografia de senhas, e controle de acesso por perfis de usuário.
+Além disso, o sistema contará com logs de auditoria e gestão de permissões. Todas essas práticas visam garantir a conformidade com a LGPD e oferecer um ambiente confiável tanto para pacientes quanto para profissionais de saúde.
+
+# 4. Próximos Passos
+Descrição dos passos seguintes após a conclusão do documento, com uma visão geral do cronograma para Portfólio I e II.
+
+# 5. Referências
+Listagem de todas as fontes de pesquisa, frameworks, bibliotecas e ferramentas que serão utilizadas.
+
+
+Considerações Professor/a:
+Considerações Professor/a:
+Considerações Professor/a:
