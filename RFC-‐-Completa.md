@@ -29,7 +29,8 @@ Funcionalidades como lembretes automatizados e notificações de risco foram inc
 * Comunicação inadequada entre pacientes e equipe médica
 * Ausência de alertas para situações de risco ou irregularidades no tratamento
 * Complexidade na visualização de tendências e padrões nos dados clínicos
-## Limitações: Delimitação dos problemas que o projeto não abordará.
+## Limitações: 
+Este projeto não abordará aspectos terapêuticos do tratamento ou recomendações clínicas automatizadas. Também não contempla a integração com dispositivos médicos na fase inicial. A aplicação não substitui a supervisão médica presencial e dependerá do correto preenchimento dos dados pelos usuários para garantir sua eficácia.
 
 # 3. Especificação Técnica
 
@@ -135,11 +136,9 @@ Para gerenciamento de tarefas:
 O DialyHome trata dados sensíveis de saúde, o que torna a segurança da informação essencial. Para proteger a confidencialidade, integridade e disponibilidade dos dados, o sistema adotará autenticação segura, criptografia de senhas, e controle de acesso por perfis de usuário.
 Além disso, o sistema contará com logs de auditoria e gestão de permissões. Todas essas práticas visam garantir a conformidade com a LGPD e oferecer um ambiente confiável tanto para pacientes quanto para profissionais de saúde.
 
-# 4. Próximos Passos
-Descrição dos passos seguintes após a conclusão do documento, com uma visão geral do cronograma para Portfólio I e II.
+# 4. Próximos Passos - Descrição dos passos seguintes após a conclusão do documento, com uma visão geral do cronograma para Portfólio I e II.
 
-# 5. Referências
-Listagem de todas as fontes de pesquisa, frameworks, bibliotecas e ferramentas que serão utilizadas.
+# 5. Referências - Listagem de todas as fontes de pesquisa, frameworks, bibliotecas e ferramentas que serão utilizadas.
 
 
 Considerações Professor/a:
