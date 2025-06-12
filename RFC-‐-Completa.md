@@ -155,7 +155,11 @@ Além disso, o sistema contará com logs de auditoria e gestão de permissões. 
 
 ![](https://uml.planttext.com/plantuml/png/XLHDZzem4BqZyHzSJbG2SkcffsK1hLgn4Ytj6KtiAJjgRAUsGvTM_J5j3rNtYlONv8zrd03Y8uLBP8_d-RsPUV6D3-12eRDswmKPcHKAnKC8kN-T90w-3fOK7egqyEYaDG5D64Yhapm34q5z7rH6QJ9wrP_5qCVxQQB11tGSMeoipgs9cBmYQBT6V0UGGTU5d1OfoCzeL4zqXhCtuhRUTNZx5bOmbuxoa7nOvrWluy7CMOdUWt3ufI1FvP_o6NrFPELcIH84YpUuB3UIh1SeY1KxuAJVLh1iOKKAHjgOfa1PF-Yy5D_RBI7sIhkA85jxyWjjLP4XSzwN6rvLe36LFpFo6ANi8TNk3XqQIL7OadnmJC_vdhL6WHNX5ikSnun-hVDWTJFZd4kmtD5pnbqhD0SirmfEmpSqstqatqBF22535vhfXl6eYUrktqSKQ5PKPHiRw1EtlPx26GztN1U6pmDPqqZ7kLL2TVE5fd9D7fRyOUxWKEGWAIR56Uloho9f6yeq5oOvDF-Rv75VTqvXIWU250UhaftWVq6LJr5UJVtZoD_ZjAiWG0e-4j_kN3UETrKireUbm_cxQTmDjxFRSgc32dlx0djHG_bBuyvTEqVr10PPQMYttcDsRk439TFoAKxGIuShZ908E7FWDS29WwwbDnlXAidf_2u1sgtvcfyTlPWyXYvge6pXgm0dpoakgiTXqez7dOCWFl8JOMmztqlERgZxX6V2Q3Y1rjfks2ly0lu3)
 
-# 4. Próximos Passos - Descrição dos passos seguintes após a conclusão do documento, com uma visão geral do cronograma para Portfólio I e II.
+# 4. Próximos Passos - 
+No decorrer do Portfólio II, as funcionalidades detalhadas nesta RFC serão implementadas de forma incremental, visando a entrega progressiva de valor e a validação contínua do sistema. Ao término desta fase, o DialyHome estará apto a operar com todos os recursos propostos, proporcionando uma solução completa para o monitoramento da diálise peritoneal domiciliar.
+Após a conclusão da implementação das funcionalidades, as próximas etapas estratégicas para a evolução da solução incluem:
+*   **Conformidade Plena com a LGPD:** Implementação de todas as diretrizes e requisitos da Lei Geral de Proteção de Dados (LGPD), garantindo a máxima segurança e privacidade das informações sensíveis dos pacientes.
+*   **Integração com Dispositivos Médicos:** Desenvolvimento de mecanismos para a aquisição automática de dados diretamente dos equipamentos de diálise peritoneal, eliminando a necessidade de registro manual e aumentando a precisão e a eficiência do monitoramento.
 
 # 5. Referências - Listagem de todas as fontes de pesquisa, frameworks, bibliotecas e ferramentas que serão utilizadas.
 
