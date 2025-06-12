@@ -49,24 +49,23 @@ Este projeto não abordará aspectos terapêuticos do tratamento ou recomendaç�
 * RF03: O sistema deve enviar lembretes via e-mail sobre horários de medicação e sessões de diálise
 * RF04: O sistema deve permitir o cadastro de informações sobre os remédios utilizados (nome, horário, frequência)
 * RF05: O sistema deve exibir histórico de tratamento com gráficos e tendências dos parâmetros
-* RF06: O sistema deve permitir a comunicação com o médico responsável via chat
-* RF07: O sistema deve permitir o upload de documentos e exames relacionados ao tratamento para visualização do médico
+* RF06: O sistema deve permitir o upload de documentos e exames relacionados ao tratamento para visualização do médico
 
 ### Módulo de Médicos
-* RF08: O sistema deve exibir um painel de controle com dados de todos os pacientes vinculados a ele
-* RF09: O sistema deve enviar ao médico alertas via email para acontecimentos fora da normalidade com os pacientes
-* RF10: O sistema deve gerar relatórios do tratamento do paciente (deve ser possível gerar um relatório por paciente e um relatório geral)
-* RF11: O sistema deve destacar divergências e situações de risco nos valores registrados
-* RF12: O sistema deve permitir o envio de recomendações personalizadas aos pacientes conforme o médico preferir
+* RF07: O sistema deve exibir um painel de controle com dados de todos os pacientes vinculados a ele
+* RF08: O sistema deve enviar ao médico alertas via email para acontecimentos fora da normalidade com os pacientes
+* RF9: O sistema deve gerar relatórios do tratamento do paciente (deve ser possível gerar um relatório por paciente e um relatório geral)
+* RF10: O sistema deve destacar divergências e situações de risco nos valores registrados
+* RF11: O sistema deve permitir o envio de recomendações personalizadas aos pacientes conforme o médico preferir
 
 ### Módulo Administrativo
-* RF13: O sistema deve permitir o gerenciamento de usuários e permissões
-* RF14: O sistema deve permitir o vinculamento do médico com o paciente
-* RF15: O sistema deve possibilitar a auditoria de acessos e modificações
-* RF16: O sistema deve realizar backup automático dos dados
-* RF17: O sistema deve gerar estatísticas de uso e relatórios de desempenho
-* RF18: O sistema deve permitir o cadastro de pacientes com informações pessoais e clínicas
-* RF19: O sistema deve permitir o cadastro de médicos e seus locais de atendimento
+* RF12: O sistema deve permitir o gerenciamento de usuários e permissões
+* RF13: O sistema deve permitir o vinculamento do médico com o paciente
+* RF14: O sistema deve possibilitar a auditoria de acessos e modificações
+* RF15: O sistema deve realizar backup automático dos dados
+* RF16: O sistema deve gerar estatísticas de uso e relatórios de desempenho
+* RF17: O sistema deve permitir o cadastro de pacientes com informações pessoais e clínicas
+* RF18: O sistema deve permitir o cadastro de médicos e seus locais de atendimento
 
 
 ## Requisitos Não-Funcionais (RNF)
