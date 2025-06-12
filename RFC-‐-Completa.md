@@ -106,11 +106,8 @@ Este projeto não abordará aspectos terapêuticos do tratamento ou recomendaç�
 
 ## 3.2. Considerações de Design
 Para o layout do projeto, o MVP será criado inicialmente utilizando uma paleta em tons claros, com o verde como cor auxiliar principal. Essa escolha visa transmitir leveza, tranquilidade e segurança, sensações importantes para um sistema voltado à saúde, especialmente em um contexto sensível como o da diálise peritoneal domiciliar.
+
 A estrutura da interface prioriza a simplicidade e a clareza, com foco em uma navegação intuitiva e direta. Os componentes serão dispostos de maneira hierárquica, destacando as informações mais relevantes, como dados clínicos recentes e notificações. O design responsivo será aplicado desde o início, garantindo que a aplicação funcione corretamente tanto em dispositivos móveis quanto em telas maiores, como notebooks e desktops.
-Além disso, a escolha tipográfica seguirá critérios de acessibilidade, com fontes legíveis e contraste adequado entre texto e fundo. Ícones universais e feedbacks visuais serão integrados à interface para facilitar o uso por pessoas com diferentes níveis de familiaridade com tecnologia.
-Visão Inicial da Arquitetura: Descrição dos componentes principais e suas interconexões.
-Padrões de Arquitetura: Indicação de padrões específicos utilizados (ex.: MVC, Microserviços).
-Modelos C4: Detalhamento da arquitetura em níveis: Contexto, Contêineres, Componentes, Código.
 
 ## 3.3. Stack Tecnológica
 ### JavaScript/TypeScript
