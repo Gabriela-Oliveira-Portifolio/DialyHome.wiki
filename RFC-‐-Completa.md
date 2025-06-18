@@ -4,8 +4,6 @@ Nome do Estudante: Gabriela Constante de Oliveira.
 
 Curso: Engenharia de Software.
 
-Data de Entrega: -.
-
 # Resumo
 Este documento apresenta o DialyHome, uma aplicação web desenvolvida para otimizar o monitoramento e o controle do tratamento de diálise peritoneal domiciliar. O sistema visa capacitar pacientes com insuficiência renal crônica a registrar seus dados clínicos de forma estruturada, enquanto oferece aos profissionais de saúde uma plataforma integrada para acompanhamento ágil e proativo, melhorando a gestão do tratamento e a qualidade de vida dos usuários.
 
@@ -151,6 +149,19 @@ Além disso, o sistema contará com logs de auditoria e gestão de permissões. 
 ### C3
 
 ![](https://uml.planttext.com/plantuml/png/XLHDZzem4BqZyHzSJbG2SkcffsK1hLgn4Ytj6KtiAJjgRAUsGvTM_J5j3rNtYlONv8zrd03Y8uLBP8_d-RsPUV6D3-12eRDswmKPcHKAnKC8kN-T90w-3fOK7egqyEYaDG5D64Yhapm34q5z7rH6QJ9wrP_5qCVxQQB11tGSMeoipgs9cBmYQBT6V0UGGTU5d1OfoCzeL4zqXhCtuhRUTNZx5bOmbuxoa7nOvrWluy7CMOdUWt3ufI1FvP_o6NrFPELcIH84YpUuB3UIh1SeY1KxuAJVLh1iOKKAHjgOfa1PF-Yy5D_RBI7sIhkA85jxyWjjLP4XSzwN6rvLe36LFpFo6ANi8TNk3XqQIL7OadnmJC_vdhL6WHNX5ikSnun-hVDWTJFZd4kmtD5pnbqhD0SirmfEmpSqstqatqBF22535vhfXl6eYUrktqSKQ5PKPHiRw1EtlPx26GztN1U6pmDPqqZ7kLL2TVE5fd9D7fRyOUxWKEGWAIR56Uloho9f6yeq5oOvDF-Rv75VTqvXIWU250UhaftWVq6LJr5UJVtZoD_ZjAiWG0e-4j_kN3UETrKireUbm_cxQTmDjxFRSgc32dlx0djHG_bBuyvTEqVr10PPQMYttcDsRk439TFoAKxGIuShZ908E7FWDS29WwwbDnlXAidf_2u1sgtvcfyTlPWyXYvge6pXgm0dpoakgiTXqez7dOCWFl8JOMmztqlERgZxX6V2Q3Y1rjfks2ly0lu3)
+
+## 3.6 Diagramas de caso de uso
+#### Paciente
+![](https://github.com/Gabriela-Oliveira-Portifolio/DialyHome/blob/main/diagrama_caso_uso_paciente.svg)
+
+#### Medico
+![](https://github.com/Gabriela-Oliveira-Portifolio/DialyHome/blob/main/diagrama_caso_uso_medico.svg)
+
+#### Administrador
+![](https://github.com/Gabriela-Oliveira-Portifolio/DialyHome/blob/main/diagrama_caso_uso_administrador.svg)
+
+#### Atividades em comum médico e paciente
+![](https://github.com/Gabriela-Oliveira-Portifolio/DialyHome/blob/main/diagrama_caso_uso_paciente_medico.svg)
 
 # 4. Próximos Passos - 
 No decorrer do Portfólio II, as funcionalidades detalhadas nesta RFC serão implementadas de forma incremental, visando a entrega progressiva de valor e a validação contínua do sistema. Ao término desta fase, o DialyHome estará apto a operar com todos os recursos propostos, proporcionando uma solução completa para o monitoramento da diálise peritoneal domiciliar.
